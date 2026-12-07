@@ -28,7 +28,7 @@ import NightMap from "./NightMap"
 
 type View = "rod" | "map" | "list"
 const SEEN_KEY = "vespers-seen"
-const REPORT_URL = "https://github.com/nhenia/faisdodo/issues/new?title=Wrong%20happy%20hour%3A%20"
+const REPORT_URL = "https://github.com/nhenalys/vespers/issues/new?title=Wrong%20happy%20hour%3A%20"
 
 const seenBefore = () => {
   try {

@@ -27,7 +27,7 @@ import { fileURLToPath } from "node:url"
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..")
 const file = path.join(root, "src", "deals.json")
-const UA = "Vespers/1.0 (https://github.com/nhenia/faisdodo; data refresh)"
+const UA = "Vespers/1.0 (https://github.com/nhenalys/vespers; data refresh)"
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 
 // --- The service area -------------------------------------------------------------------------

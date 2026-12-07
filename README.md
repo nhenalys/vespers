@@ -4,9 +4,9 @@ New Orleans happy hours. Only the ones the bar itself confirmed.
 
 Open it and a willow dowsing rod swings toward the nearest bar whose happy hour is on **right now**. Tap *Walk there* and Google Maps walks you in. The moon in the corner is full when something near you is lit and a thin crescent when nothing is.
 
-This is a fresh start (Dec 2026). It replaces the Fais DoDo build in this repo. The engine (New Orleans clock, happy-hour windows, opening hours, walking time, offline copy) comes from the Clutched oyster app, [nhenia/moystermoi](https://github.com/nhenia/moystermoi). The look, the data and the dowsing rod are new.
+This is a fresh start (Dec 2026). It replaces the earlier Fais DoDo build (nhenia/faisdodo), whose history is kept here. The engine (New Orleans clock, happy-hour windows, opening hours, walking time, offline copy) comes from the Clutched oyster app, [nhenia/moystermoi](https://github.com/nhenia/moystermoi). The look, the data and the dowsing rod are new.
 
-Live site, once this branch is merged and Pages is on: `https://nhenia.github.io/faisdodo/`
+Live site, once Pages is on: `https://nhenalys.github.io/vespers/`
 
 ## What it does
 

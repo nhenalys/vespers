@@ -13,7 +13,7 @@ Goal: anyone in New Orleans, grandma or a bartender off shift, finds a confirmed
 - [x] Verified: 9 logic/data tests, typecheck, build, 38 browser checks (phone + desktop, axe audit)
 
 ## Next
-- [ ] Merge the pull request, then Settings → Pages → Source: GitHub Actions
+- [ ] Settings → Pages → Source: GitHub Actions
 - [ ] Phone round: the call list (`data/call-list.json`) and the 3 leads, with the Launch Kit script
 - [ ] Weekly Y/N text check-in (agent turns replies into updates). Needs an SMS number and a decision on the provider
 - [ ] Public corrections list after a month's grace (decided, not built)
@@ -21,7 +21,7 @@ Goal: anyone in New Orleans, grandma or a bartender off shift, finds a confirmed
 - [ ] Toups Meatery: its site lists two sets of opening hours; ask which is right
 - [ ] Costera: which days is 4–6 pm?
 - [ ] Decide where "Report a mistake" goes (now a GitHub issue; a form or text line would suit bartenders better)
-- [ ] Rename the repo to `vespers` (GitHub Settings → rename) so the address reads nhenia.github.io/vespers
+- [x] Moved to its own repo, nhenalys/vespers (2026-12-07), so the address reads nhenalys.github.io/vespers
 
 ## Lessons
 - The sandbox can't reach map tiles or the Census geocoder; the web-fetch tool can. The robot runs for real in GitHub Actions.

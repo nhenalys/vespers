@@ -53,7 +53,7 @@ Rebase on `origin/main` first.
 - Only confirmations: commit to `main` as `data: confirmed <N> happy hours (<date>)` and push.
 - Any change, addition or removal: branch `data/check-<date>`, push, open a pull request through the
   REST API (`gh pr create` is blocked in these sessions):
-  `gh api repos/nhenia/faisdodo/pulls -f title="Happy hour changes <date>" -f head="data/check-<date>" -f base=main -F body=@body.md`.
+  `gh api repos/nhenalys/vespers/pulls -f title="Happy hour changes <date>" -f head="data/check-<date>" -f base=main -F body=@body.md`.
   Body in plain words: a table (Bar | Was | Now | Proof link), then confirmations, then the call list.
 - End with one line, which becomes the phone notification:
   `Checked 6 · 4 still lit · 1 change waiting for your OK · call Tujague's (only press says daily 3–5)`.
