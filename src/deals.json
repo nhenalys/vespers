@@ -10,13 +10,31 @@
       "address": "801 Chartres St, New Orleans, LA 70116",
       "lat": 29.95831,
       "lng": -90.06305,
-      "kind": ["cocktails", "wine", "beer"],
+      "kind": [
+        "cocktails",
+        "wine",
+        "beer"
+      ],
       "price": 6,
       "deal": "$6 house pours, red and white wine specials, all beers, house Bloody Mary",
-      "days": [1, 2, 3, 4, 5],
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "start": "15:00",
       "end": "17:00",
-      "hours": ["15:00-21:30", "15:00-21:30", "15:00-21:30", "15:00-21:30", "15:00-21:30", "15:00-22:30", "15:00-22:30"],
+      "hours": [
+        "15:00-21:30",
+        "15:00-21:30",
+        "15:00-21:30",
+        "15:00-21:30",
+        "15:00-21:30",
+        "15:00-22:30",
+        "15:00-22:30"
+      ],
       "note": "Bar and courtyard hours.",
       "phone": "(504) 568-1885",
       "website": "https://muriels.com/",
@@ -31,13 +49,31 @@
       "address": "337 Chartres St, New Orleans, LA 70130",
       "lat": 29.95459,
       "lng": -90.06639,
-      "kind": ["cocktails", "wine", "beer", "food"],
+      "kind": [
+        "cocktails",
+        "wine",
+        "beer",
+        "food"
+      ],
       "price": 5,
       "deal": "$6 French 75, $7 Sazerac, $8 Ramos Gin Fizz, $5 beers and wines, $12 beer + shot",
-      "days": [1, 2, 3, 4],
+      "days": [
+        1,
+        2,
+        3,
+        4
+      ],
       "start": "16:00",
       "end": "18:00",
-      "hours": ["09:00-22:00", "11:00-21:00", "11:00-21:00", "11:00-21:00", "11:00-21:00", "09:00-22:00", "09:00-22:00"],
+      "hours": [
+        "09:00-22:00",
+        "11:00-21:00",
+        "11:00-21:00",
+        "11:00-21:00",
+        "11:00-21:00",
+        "09:00-22:00",
+        "09:00-22:00"
+      ],
       "note": "Small plates too: crab cake $15, shrimp sliders $15.",
       "phone": "(504) 598-5005",
       "website": "https://www.kingfishneworleans.com/",
@@ -52,13 +88,29 @@
       "address": "1113 Decatur St, New Orleans, LA 70116",
       "lat": 29.96006,
       "lng": -90.05987,
-      "kind": ["cocktails"],
+      "kind": [
+        "cocktails"
+      ],
       "price": null,
       "deal": "",
-      "days": [1, 2, 3, 4, 5],
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "start": "17:00",
       "end": "19:00",
-      "hours": ["17:00-22:00", "17:00-22:00", "17:00-22:00", "17:00-22:00", "17:00-22:00", "17:00-22:00", "17:00-22:00"],
+      "hours": [
+        "17:00-22:00",
+        "17:00-22:00",
+        "17:00-22:00",
+        "17:00-22:00",
+        "17:00-22:00",
+        "17:00-22:00",
+        "17:00-22:00"
+      ],
       "note": "Rum bar. Their site posts the hours but not the specials. Hours are last dinner seating.",
       "phone": "(504) 581-1112",
       "website": "https://www.caneandtablenola.com/",
@@ -73,13 +125,34 @@
       "address": "333 St Charles Ave, New Orleans, LA 70130",
       "lat": 29.95015,
       "lng": -90.07043,
-      "kind": ["cocktails", "wine", "beer", "food"],
+      "kind": [
+        "cocktails",
+        "wine",
+        "beer",
+        "food"
+      ],
       "price": null,
       "deal": "",
-      "days": [0, 1, 2, 3, 4, 5, 6],
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
       "start": "15:00",
       "end": "18:00",
-      "hours": ["07:00-22:00", "07:00-22:00", "07:00-22:00", "07:00-22:00", "07:00-22:00", "07:00-22:00", "07:00-22:00"],
+      "hours": [
+        "07:00-22:00",
+        "07:00-22:00",
+        "07:00-22:00",
+        "07:00-22:00",
+        "07:00-22:00",
+        "07:00-22:00",
+        "07:00-22:00"
+      ],
       "note": "Their site posts the hours but not the specials.",
       "phone": "(504) 378-2840",
       "website": "https://www.lukeneworleans.com/",
@@ -94,13 +167,31 @@
       "address": "1001 Poydras St, New Orleans, LA 70112",
       "lat": 29.95054,
       "lng": -90.07427,
-      "kind": ["wine", "cocktails", "food"],
+      "kind": [
+        "wine",
+        "cocktails",
+        "food"
+      ],
       "price": 6,
       "deal": "$6 house wine by the glass, $30 bottle, $8 wine flight, $9 Garden Daiquiri, bites $5–12",
-      "days": [1, 2, 3, 4, 5],
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "start": "15:00",
       "end": "18:00",
-      "hours": ["10:30-21:00", "11:00-21:00", "11:00-21:00", "11:00-21:00", "11:00-21:00", "11:00-22:00", "10:30-22:00"],
+      "hours": [
+        "10:30-21:00",
+        "11:00-21:00",
+        "11:00-21:00",
+        "11:00-21:00",
+        "11:00-21:00",
+        "11:00-22:00",
+        "10:30-22:00"
+      ],
       "note": "Wine pub.",
       "phone": "(504) 208-9535",
       "website": "https://www.coppervine.com/",
@@ -116,13 +207,30 @@
       "address": "317 Magazine St, New Orleans, LA 70130",
       "lat": 29.95042,
       "lng": -90.0677,
-      "kind": ["cocktails", "wine"],
+      "kind": [
+        "cocktails",
+        "wine"
+      ],
       "price": null,
       "deal": "",
-      "days": [2, 3, 4, 5, 6],
+      "days": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
       "start": "17:00",
       "end": "19:00",
-      "hours": ["07:00-14:00", "07:00-14:00", "07:00-14:00,17:00-22:00", "07:00-14:00,17:00-22:00", "07:00-14:00,17:00-22:00", "07:00-14:00,17:00-22:00", "07:00-14:00,17:00-22:00"],
+      "hours": [
+        "07:00-14:00",
+        "07:00-14:00",
+        "07:00-14:00,17:00-22:00",
+        "07:00-14:00,17:00-22:00",
+        "07:00-14:00,17:00-22:00",
+        "07:00-14:00,17:00-22:00",
+        "07:00-14:00,17:00-22:00"
+      ],
       "note": "French brasserie in the Eliza Jane hotel. Specials not posted.",
       "phone": "(504) 732-2400",
       "website": "https://www.couvant.com/",
@@ -137,14 +245,35 @@
       "address": "611 O'Keefe Ave, New Orleans, LA 70113",
       "lat": 29.94902,
       "lng": -90.07473,
-      "kind": ["cocktails", "wine", "food"],
+      "kind": [
+        "cocktails",
+        "wine",
+        "food"
+      ],
       "price": null,
       "deal": "",
-      "days": [1, 2, 3, 4, 5],
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "start": "17:00",
       "end": "18:00",
-      "hours": ["17:00-21:00", "17:00-21:00", "17:00-21:00", "17:00-21:00", "17:00-21:00", "17:00-22:00", "17:00-22:00"],
-      "byDay": { "1": "Service industry: 20% off tasting menus at the bar", "3": "50% off select bottles of wine" },
+      "hours": [
+        "17:00-21:00",
+        "17:00-21:00",
+        "17:00-21:00",
+        "17:00-21:00",
+        "17:00-21:00",
+        "17:00-22:00",
+        "17:00-22:00"
+      ],
+      "byDay": {
+        "1": "Service industry: 20% off tasting menus at the bar",
+        "3": "50% off select bottles of wine"
+      },
       "note": "One hour only. Not during special local events.",
       "phone": "(504) 518-6345",
       "website": "https://www.maypoprestaurant.com/",
@@ -159,13 +288,30 @@
       "address": "600 Poland Ave, New Orleans, LA 70117",
       "lat": 29.95971,
       "lng": -90.03312,
-      "kind": ["wine", "cocktails"],
+      "kind": [
+        "wine",
+        "cocktails"
+      ],
       "price": null,
       "deal": "",
-      "days": [1, 2, 3, 4, 5],
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "start": "16:00",
       "end": "18:00",
-      "hours": ["12:00-22:00", "16:00-22:00", "16:00-22:00", "16:00-22:00", "16:00-22:00", "12:00-23:00", "12:00-23:00"],
+      "hours": [
+        "12:00-22:00",
+        "16:00-22:00",
+        "16:00-22:00",
+        "16:00-22:00",
+        "16:00-22:00",
+        "12:00-23:00",
+        "12:00-23:00"
+      ],
       "note": "Happy hour is in the Treehouse lounge. Specials not posted.",
       "phone": "(504) 948-9111",
       "website": "https://www.bacchanalwine.com/",
@@ -180,10 +326,19 @@
       "address": "845 N Carrollton Ave, New Orleans, LA 70119",
       "lat": 29.98001,
       "lng": -90.09496,
-      "kind": ["cocktails", "food"],
+      "kind": [
+        "cocktails",
+        "food"
+      ],
       "price": null,
       "deal": "",
-      "days": [1, 2, 3, 4, 5],
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "start": "15:00",
       "end": "17:00",
       "hours": null,
@@ -201,13 +356,33 @@
       "address": "4933 Magazine St, New Orleans, LA 70115",
       "lat": 29.92036,
       "lng": -90.10837,
-      "kind": ["beer", "wine", "cocktails"],
+      "kind": [
+        "beer",
+        "wine",
+        "cocktails"
+      ],
       "price": 3,
       "deal": "A different special every day",
-      "days": [0, 1, 2, 3, 4, 5, 6],
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
       "start": "14:00",
       "end": "17:00",
-      "hours": ["11:00-23:00", "11:00-23:00", "11:00-23:00", "11:00-23:00", "11:00-23:00", "11:00-23:00", "11:00-22:00"],
+      "hours": [
+        "11:00-23:00",
+        "11:00-23:00",
+        "11:00-23:00",
+        "11:00-23:00",
+        "11:00-23:00",
+        "11:00-23:00",
+        "11:00-22:00"
+      ],
       "byDay": {
         "0": "Half-price draft beer",
         "1": "Half-price pitchers of beer",
@@ -230,14 +405,26 @@
       "address": "4938 Prytania St, New Orleans, LA 70115",
       "lat": 29.92451,
       "lng": -90.10821,
-      "kind": ["cocktails", "wine", "food"],
+      "kind": [
+        "cocktails",
+        "wine",
+        "food"
+      ],
       "price": null,
       "deal": "",
       "days": [],
       "start": null,
       "end": null,
       "hhUnposted": "4–6 pm (days not posted; open Wed–Sun)",
-      "hours": ["16:00-21:00", "closed", "closed", "16:00-21:00", "16:00-21:00", "16:00-21:00", "16:00-21:00"],
+      "hours": [
+        "16:00-21:00",
+        "closed",
+        "closed",
+        "16:00-21:00",
+        "16:00-21:00",
+        "16:00-21:00",
+        "16:00-21:00"
+      ],
       "note": "Spanish. Their site posts happy hour as 4–6 pm without saying which days.",
       "phone": "(504) 302-2332",
       "website": "https://www.costerarestaurant.com/",
@@ -252,7 +439,11 @@
       "address": "2900 Chartres St, New Orleans, LA 70117",
       "lat": 29.96306,
       "lng": -90.04842,
-      "kind": ["cocktails", "wine", "food"],
+      "kind": [
+        "cocktails",
+        "wine",
+        "food"
+      ],
       "price": null,
       "deal": "",
       "days": [],
@@ -274,13 +465,26 @@
       "address": "509 S Carrollton Ave, New Orleans, LA 70118",
       "lat": 29.94246,
       "lng": -90.13452,
-      "kind": ["food", "beer"],
+      "kind": [
+        "food",
+        "beer"
+      ],
       "price": null,
       "deal": "Half-price Louisiana wild oysters",
-      "days": [2],
+      "days": [
+        2
+      ],
       "start": "15:00",
       "end": "00:00",
-      "hours": ["11:00-01:00", "11:00-01:00", "11:00-01:00", "11:00-01:00", "11:00-01:00", "11:00-01:00", "11:00-01:00"],
+      "hours": [
+        "11:00-01:00",
+        "11:00-01:00",
+        "11:00-01:00",
+        "11:00-01:00",
+        "11:00-01:00",
+        "11:00-01:00",
+        "11:00-01:00"
+      ],
       "note": "A Tuesday special rather than a happy hour. 21 and over.",
       "phone": "(504) 866-9104",
       "website": "https://www.cooterbrowns.com/",
@@ -295,10 +499,20 @@
       "address": "819 Conti St, New Orleans, LA 70112",
       "lat": 29.95644,
       "lng": -90.06788,
-      "kind": ["cocktails", "wine", "beer"],
+      "kind": [
+        "cocktails",
+        "wine",
+        "beer"
+      ],
       "price": 7,
       "deal": "$7 Broussard's and New Orleans classics (Pimm's Cup, Hurricane, French 76)",
-      "days": [0, 1, 4, 5, 6],
+      "days": [
+        0,
+        1,
+        4,
+        5,
+        6
+      ],
       "start": "15:00",
       "end": "18:00",
       "hours": null,
@@ -315,10 +529,22 @@
       "address": "429 Decatur St, New Orleans, LA 70130",
       "lat": 29.9549,
       "lng": -90.06454,
-      "kind": ["cocktails", "wine", "beer"],
+      "kind": [
+        "cocktails",
+        "wine",
+        "beer"
+      ],
       "price": null,
       "deal": "",
-      "days": [0, 1, 2, 3, 4, 5, 6],
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
       "start": "15:00",
       "end": "17:00",
       "hours": null,
@@ -335,7 +561,11 @@
       "address": "1036 N Rampart St, New Orleans, LA 70116",
       "lat": 29.9632,
       "lng": -90.06584,
-      "kind": ["wine", "cocktails", "beer"],
+      "kind": [
+        "wine",
+        "cocktails",
+        "beer"
+      ],
       "price": 5,
       "deal": "$5 well cocktails, house wines, house margaritas, Tito's and draft beer",
       "days": [],
@@ -349,5 +579,36 @@
       "source": "https://frenchquarterly.com/node/820",
       "confidence": "lead"
     }
-  ]
+  ],
+  "checks": {
+    "ranAt": "2026-12-07",
+    "area": "Orleans Parish only (no Kenner, Metairie, Chalmette or other suburbs)",
+    "brokenLinks": [
+      "muriels",
+      "pizza-domenica"
+    ],
+    "outOfArea": [],
+    "changedPages": [],
+    "priceNotOnPage": [
+      "kingfish"
+    ],
+    "unreadablePages": [
+      "babs",
+      "maypop"
+    ],
+    "fingerprints": {
+      "bacchanal": "be186a8f8fff49f3",
+      "broussards": "167f6da0f82c1c65",
+      "cane-and-table": "1da86bc4d7a4d856",
+      "cooter-browns": "9c99e4a516eafefc",
+      "copper-vine": "797f44387028151b",
+      "costera": "f334d80d3d80cebb",
+      "couvant": "31bd0643e675f792",
+      "effervescence": "278fd2523c4c7ad2",
+      "kingfish": "d85b108d3947709a",
+      "luke": "674fa2d11f4f514e",
+      "toups-meatery": "ad0b52b4d6d29189",
+      "tujagues": "6c71873cecf7883c"
+    }
+  }
 }
