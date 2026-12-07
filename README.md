@@ -2,7 +2,7 @@
 
 **New Orleans happy hours. Only the ones the bar itself confirmed.**
 
-Vespers is a lamp for the bayou after five. Open it and a willow dowsing rod swings toward the nearest bar whose happy hour is on *right now*. Tap **Walk there** and your map app walks you in. No scrolling through stale lists, no "was this still a thing?" at the door.
+Vespers is a lamp for New Orleans eventide. Open it and a willow dowsing rod swings toward the nearest bar whose happy hour is on *right now*. Tap **Walk there** and your map app walks you in. No scrolling through a reskinned Yelp app. Vespers verifies with actual restaurants and bars to make sure everything is *fresh* and accurate.
 
 Live site: **https://nhenalys.github.io/vespers/** (once GitHub Pages is switched on, see [Publishing](#publishing)).
 
