@@ -1,41 +1,58 @@
-# Vespers
+# 🌕 Vespers
 
-New Orleans happy hours. Only the ones the bar itself confirmed.
+**New Orleans happy hours. Only the ones the bar itself confirmed.**
 
-Open it and a willow dowsing rod swings toward the nearest bar whose happy hour is on **right now**. Tap *Walk there* and Google Maps walks you in. The moon in the corner is full when something near you is lit and a thin crescent when nothing is.
+Vespers is a lamp for the bayou after five. Open it and a willow dowsing rod swings toward the nearest bar whose happy hour is on *right now*. Tap **Walk there** and your map app walks you in. No scrolling through stale lists, no "was this still a thing?" at the door.
 
-This is a fresh start (Dec 2026). It replaces the earlier Fais DoDo build (nhenia/faisdodo), whose history is kept here. The engine (New Orleans clock, happy-hour windows, opening hours, walking time, offline copy) comes from the Clutched oyster app, [nhenia/moystermoi](https://github.com/nhenia/moystermoi). The look, the data and the dowsing rod are new.
+Live site: **https://nhenalys.github.io/vespers/** (once GitHub Pages is switched on, see [Publishing](#publishing)).
 
-Live site, once Pages is on: `https://nhenalys.github.io/vespers/`
+---
 
-## What it does
+## How it feels to use
 
-- **First visit:** a welcome screen (moon, Spanish moss, how many bars are lit right now). *Follow the rod* asks for location. *Start from Jackson Square* doesn't.
-- **Every visit after:** straight into the rod.
-- **Rod:** points at the nearest lit bar, or the next to light today. North is the top of the dial; *Turn the rod with my phone* uses the phone's compass instead. When nothing is lit, the rod hangs slack and says so.
-- **Map:** the street map after dark. Glowing moons are lit, half-moons light later today, rings are not tonight, dashed rings mean call first.
-- **List:** Lit now, Lights later today, Not tonight, Call first.
-- **Details:** today's special, hours, Walk there, Call, Website, and the proof: which page the happy hour came from and on what date.
-- Always New Orleans time. Works offline after the first visit. Installs to a phone's home screen.
+| Moment | What you see |
+|---|---|
+| **First visit** | A welcome under Spanish moss and a moon, with a count of how many bars are lit right now. *Follow the rod* asks for your location; *Start from Jackson Square* doesn't. |
+| **Every visit after** | Straight to the rod. |
+| **The rod** | Points at the nearest lit bar, or the next one to light today. North is up, or tap *Turn the rod with my phone* to use the compass. When nothing's on, the rod hangs slack and says so. |
+| **The moon** | Full when something near you is lit, a thin crescent when nothing is. |
+| **Map** | The street map after dark. Glowing moons are lit, half-moons light later today, rings are dark tonight, dashed rings mean *call first*. |
+| **List** | Lit now · Lights later today · Not tonight · Call first. |
+| **A bar's card** | Today's special, hours, Walk there, Call, Website, and the receipt: which page the happy hour came from and the date it was checked. |
+
+Always New Orleans time. Works offline after the first visit. Installs to a phone's home screen. Built to be fast for anyone, from grandma to a bartender coming off shift.
 
 ## The one rule: only what's lit
 
+Vespers would rather show nothing than show something wrong.
+
 | What we know | What the app shows |
 |---|---|
-| The bar's own website or staff said it, in the last 21 days | Lit (when it's on) |
-| Same, but more than 21 days ago | Faded to **Call first** automatically |
+| The bar's own website or staff said it, within the last 21 days | **Lit** (when it's on) |
+| Same, but more than 21 days ago | Fades to **Call first** on its own |
 | Only press, a tourism site or a listing says it | **Call first**, never lit |
-| Nothing found | Not in the app. It's on the call list. |
+| Nothing found | Left out, and put on the call list |
 
-## The data (`src/deals.json`)
+Coverage is New Orleans proper (Orleans Parish). Kenner, Metairie, Chalmette and the other suburbs are fenced out automatically.
 
-Built 2026-12-06 from the 50 bars in the *Happy Hour Accuracy Audit* sheet. Each bar's own website was read that day.
+## What's inside
 
-- **13 confirmed** on the bar's own site: Muriel's, Kingfish, Cane & Table, Lüke, Copper Vine, Couvant, Maypop, Bacchanal, Toups Meatery, Pizza Domenica, Costera, Bywater American Bistro, Cooter Brown's.
-- **3 leads**, press only, shown as Call first: Broussard's, Tujague's, Effervescence.
-- **30 on the call list** (`data/call-list.json`): no happy hour on their own site, or the site couldn't be read. Call them with the script in the *Vespers Launch Kit*.
+```
+src/
+  deals.json          ← the bars and their happy hours (the file you'll edit most)
+  vespers/            ← the app: rod, map, list, moon, welcome screen
+    logic.ts          ← New Orleans clock, "is it on now?", opening hours, walking time
+data/call-list.json   ← bars to phone because their own site doesn't say
+scripts/              ← the data robot
+.github/workflows/    ← publishing + twice-weekly data checks
+.claude/skills/       ← the checklist Claude follows to re-verify bars
+tests/                ← logic tests + phone/desktop browser checks
+tasks/todo.md         ← what's done and what's next
+```
 
-Each entry:
+## Editing the happy hours
+
+Everything lives in `src/deals.json`. One bar looks like this:
 
 ```json
 {
@@ -58,29 +75,44 @@ Each entry:
 }
 ```
 
-- `days`: 0 = Sunday … 6 = Saturday. Times are 24-hour (`"15:00"`). A window past midnight ends earlier than it starts.
-- `hours`: seven days, **Sunday first**. `"closed"`, `null` if not posted, or two windows joined by a comma.
-- `price`: the cheapest posted happy-hour price, or `null`. `deal: ""` when the bar posts times but not specials.
-- `byDay`: a different special each day, `{ "1": "Half-price pitchers" }`.
-- `hhUnposted`: the bar has a happy hour but doesn't post the times.
-- Confirmed by phone? `"source": "phone: Dana, bar manager"` and today's date in `verified`.
-- New bar: copy an entry, give it a unique `id`. Leave `lat`/`lng` out and the robot maps it.
+Cheat sheet:
 
-## Keeping it true
+- **`days`**: 0 = Sunday … 6 = Saturday. Times are 24-hour (`"15:00"`). A window past midnight just ends "earlier" than it starts.
+- **`hours`**: seven entries, **Sunday first**. Use `"closed"`, `null` if not posted, or two windows joined by a comma.
+- **`price`**: the cheapest posted happy-hour price, or `null`. Use `deal: ""` when the bar posts times but not specials.
+- **`byDay`**: a different special each day, e.g. `{ "1": "Half-price pitchers" }`.
+- **`hhUnposted`**: the bar has a happy hour but doesn't post the times.
+- **Confirmed by phone?** Set `"source": "phone: Dana, bar manager"` and today's date in `verified`.
+- **New bar?** Copy an entry and give it a unique `id`. Leave out `lat`/`lng` and the robot will map it.
 
-- **Data robot** (`.github/workflows/refresh-data.yml`, Mondays and Thursdays and on every data change): maps missing addresses, fences everything to Orleans Parish (a Metairie bar fails the run), checks every source link, fingerprints each happy-hour page, and opens a *Happy hours to re-check* issue. It never edits happy hours.
-- **Check skill** (`.claude/skills/verify-happy-hours/SKILL.md`): the checklist Claude follows to re-confirm 6 bars at a time against their own sites, open a pull request for anything that changed, and work 2 bars off the call list.
-- **Weekly text check-in** with each bar's bartender or manager (Y/N): planned, not built yet. See `tasks/todo.md`.
+### Where the data stands (checked 2026-12-06)
 
-## Running it
+- **13 confirmed** on the bar's own site: Muriel's, Kingfish, Cane & Table, Lüke, Copper Vine, Couvant, Maypop, Bacchanal, Toups Meatery, Pizza Domenica, Costera, Bywater American Bistro, Cooter Brown's.
+- **3 leads** from press only, shown as *Call first*: Broussard's, Tujague's, Effervescence.
+- **30 on the call list** (`data/call-list.json`): no happy hour on their own site, or the site couldn't be read.
+
+## Keeping it honest
+
+- **Data robot** (`.github/workflows/refresh-data.yml`) runs Mondays and Thursdays and whenever the data changes. It maps missing addresses, enforces the Orleans Parish fence, checks every source link, notices when a bar's happy-hour page changes, and opens a *Happy hours to re-check* issue. It never edits a happy hour itself; a human always confirms.
+- **Re-check skill** (`.claude/skills/verify-happy-hours/SKILL.md`): Claude re-confirms 6 bars at a time against their own sites, opens a pull request for anything that changed, and works through the call list.
+- **Report a mistake**: every bar card links to a GitHub issue form in this repo.
+- **Coming next**: a weekly yes/no text check-in with each bar's bartender or manager. See `tasks/todo.md`.
+
+## Running it on a computer
 
 ```
 pnpm install
-pnpm dev          # local preview
+pnpm dev          # local preview at http://localhost:5173
 pnpm test         # logic + data checks
 pnpm typecheck
 pnpm build && pnpm preview --port 4173
 python tests/e2e.py http://localhost:4173/   # phone + desktop browser checks, accessibility audit
 ```
 
-Deploys to GitHub Pages from `main` (Settings → Pages → Source: GitHub Actions). The deploy stops if any test fails.
+## Publishing
+
+The site publishes itself to GitHub Pages every time `main` changes, and refuses to publish if any test fails. To switch it on once: **Settings → Pages → Source: GitHub Actions**.
+
+## Lineage
+
+Vespers started life as **Fais DoDo** ([nhenia/faisdodo](https://github.com/nhenia/faisdodo)), whose history is kept here. Its engine (the New Orleans clock, happy-hour windows, opening hours, walking time, offline copy) comes from the Clutched / Moyster oyster happy-hour app ([nhenia/moystermoi](https://github.com/nhenia/moystermoi)). The look, the data and the dowsing rod are Vespers' own.
