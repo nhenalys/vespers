@@ -581,16 +581,14 @@
     }
   ],
   "checks": {
-    "ranAt": "2026-12-10",
+    "ranAt": "2026-12-14",
     "area": "Orleans Parish only (no Kenner, Metairie, Chalmette or other suburbs)",
     "brokenLinks": [
       "muriels",
       "pizza-domenica"
     ],
     "outOfArea": [],
-    "changedPages": [
-      "luke"
-    ],
+    "changedPages": [],
     "priceNotOnPage": [
       "kingfish"
     ],
