@@ -581,9 +581,10 @@
     }
   ],
   "checks": {
-    "ranAt": "2026-12-24",
+    "ranAt": "2026-12-28",
     "area": "Orleans Parish only (no Kenner, Metairie, Chalmette or other suburbs)",
     "brokenLinks": [
+      "muriels",
       "pizza-domenica"
     ],
     "outOfArea": [],
@@ -593,9 +594,7 @@
     ],
     "unreadablePages": [
       "babs",
-      "maypop",
-      "muriels",
-      "toups-meatery"
+      "maypop"
     ],
     "fingerprints": {
       "bacchanal": "be186a8f8fff49f3",
